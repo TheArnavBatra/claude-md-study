@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="540" viewBox="0 0 1280 540" font-family="Helvetica, Arial, sans-serif">
+<style>.f{animation:p 4.5s ease-in-out 2;transform-box:fill-box;transform-origin:center}@keyframes p{0%,14%,100%{transform:none}7%{transform:translateY(-4px) scale(1.18)}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05201a"/><stop offset="1" stop-color="#0b3d2e"/></linearGradient>
+<radialGradient id="ga"><stop offset="0" stop-color="#fbbf24" stop-opacity=".22"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+<radialGradient id="gb"><stop offset="0" stop-color="#34d399" stop-opacity=".2"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+<filter id="b" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+<clipPath id="c"><rect width="1280" height="540" rx="14"/></clipPath>
+<g id="a"><path d="M3 0H20L30 10V35a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" fill="#fbbf24"/><path d="M20 0V10H30z" fill="#fde68a"/><path d="M7 19H23M7 27H18" stroke="#05201a" stroke-width="3.4" stroke-linecap="round"/></g><path id="ao" d="M3 1H20L29 10V35a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="none" stroke="#fbbf24" stroke-opacity=".38" stroke-width="2.4"/>
+<g id="m"><path d="M3 0H20L30 10V35a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" fill="#34d399"/><path d="M20 0V10H30z" fill="#a7f3d0"/><path d="M7 19H23M7 27H18" stroke="#05201a" stroke-width="3.4" stroke-linecap="round"/></g><path id="mo" d="M3 1H20L29 10V35a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="none" stroke="#34d399" stroke-opacity=".38" stroke-width="2.4"/>
+</defs><g clip-path="url(#c)"><rect width="1280" height="540" fill="url(#g)"/><g stroke="#fff" stroke-opacity=".035" stroke-width="2">
+<path d="M64 0V540"/>
+<path d="M128 0V540"/>
+<path d="M192 0V540"/>
+<path d="M256 0V540"/>
+<path d="M320 0V540"/>
+<path d="M384 0V540"/>
+<path d="M448 0V540"/>
+<path d="M512 0V540"/>
+<path d="M576 0V540"/>
+<path d="M640 0V540"/>
+<path d="M704 0V540"/>
+<path d="M768 0V540"/>
+<path d="M832 0V540"/>
+<path d="M896 0V540"/>
+<path d="M960 0V540"/>
+<path d="M1024 0V540"/>
+<path d="M1088 0V540"/>
+<path d="M1152 0V540"/>
+<path d="M1216 0V540"/>
+<path d="M0 64H1280"/>
+<path d="M0 128H1280"/>
+<path d="M0 192H1280"/>
+<path d="M0 256H1280"/>
+<path d="M0 320H1280"/>
+<path d="M0 384H1280"/>
+<path d="M0 448H1280"/>
+<path d="M0 512H1280"/>
+</g><ellipse cx="200" cy="300" rx="420" ry="330" fill="url(#ga)"/><ellipse cx="840" cy="300" rx="420" ry="330" fill="url(#gb)"/></g>
+<text x="50" y="84" font-size="46" font-weight="700" fill="#fff">Developers tell AI agents “don’t” more than “do”</text>
+<rect x="48" y="122" width="578" height="340" rx="18" fill="#fbbf24" fill-opacity=".07" stroke="#fbbf24" stroke-opacity=".45" stroke-width="2"/>
+<text x="74" y="292" font-size="118" font-weight="700" fill="#fbbf24" letter-spacing="-4" filter="url(#b)" opacity=".5">74%</text>
+<text x="74" y="292" font-size="118" font-weight="700" fill="#fbbf24" letter-spacing="-4">74%</text>
+<g font-size="25" fill="#fff"><text x="78" y="344">of files say</text><text x="78" y="382" font-weight="700">“never” or “don’t”</text></g>
+<g transform="translate(340 146.0) scale(.62)"><g class="f" style="animation-delay:400ms"><use href="#a"/></g></g>
+<g transform="translate(366.5 146.0) scale(.62)"><g class="f" style="animation-delay:490ms"><use href="#a"/></g></g>
+<g transform="translate(393 146.0) scale(.62)"><g class="f" style="animation-delay:580ms"><use href="#a"/></g></g>
+<g transform="translate(419.5 146.0) scale(.62)"><g class="f" style="animation-delay:670ms"><use href="#a"/></g></g>
+<g transform="translate(446 146.0) scale(.62)"><g class="f" style="animation-delay:760ms"><use href="#a"/></g></g>
+<g transform="translate(472.5 146.0) scale(.62)"><g class="f" style="animation-delay:850ms"><use href="#a"/></g></g>
+<g transform="translate(499 146.0) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#a"/></g></g>
+<g transform="translate(525.5 146.0) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#a"/></g></g>
+<g transform="translate(552 146.0) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#a"/></g></g>
+<g transform="translate(578.5 146.0) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#a"/></g></g>
+<g transform="translate(340 175.8) scale(.62)"><g class="f" style="animation-delay:490ms"><use href="#a"/></g></g>
+<g transform="translate(366.5 175.8) scale(.62)"><g class="f" style="animation-delay:580ms"><use href="#a"/></g></g>
+<g transform="translate(393 175.8) scale(.62)"><g class="f" style="animation-delay:670ms"><use href="#a"/></g></g>
+<g transform="translate(419.5 175.8) scale(.62)"><g class="f" style="animation-delay:760ms"><use href="#a"/></g></g>
+<g transform="translate(446 175.8) scale(.62)"><g class="f" style="animation-delay:850ms"><use href="#a"/></g></g>
+<g transform="translate(472.5 175.8) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#a"/></g></g>
+<g transform="translate(499 175.8) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#a"/></g></g>
+<g transform="translate(525.5 175.8) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#a"/></g></g>
+<g transform="translate(552 175.8) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#a"/></g></g>
+<g transform="translate(578.5 175.8) scale(.62)"><g class="f" style="animation-delay:1300ms"><use href="#a"/></g></g>
+<g transform="translate(340 205.6) scale(.62)"><g class="f" style="animation-delay:580ms"><use href="#a"/></g></g>
+<g transform="translate(366.5 205.6) scale(.62)"><g class="f" style="animation-delay:670ms"><use href="#a"/></g></g>
+<g transform="translate(393 205.6) scale(.62)"><g class="f" style="animation-delay:760ms"><use href="#a"/></g></g>
+<g transform="translate(419.5 205.6) scale(.62)"><g class="f" style="animation-delay:850ms"><use href="#a"/></g></g>
+<g transform="translate(446 205.6) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#a"/></g></g>
+<g transform="translate(472.5 205.6) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#a"/></g></g>
+<g transform="translate(499 205.6) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#a"/></g></g>
+<g transform="translate(525.5 205.6) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#a"/></g></g>
+<g transform="translate(552 205.6) scale(.62)"><g class="f" style="animation-delay:1300ms"><use href="#a"/></g></g>
+<g transform="translate(578.5 205.6) scale(.62)"><g class="f" style="animation-delay:1390ms"><use href="#a"/></g></g>
+<g transform="translate(340 235.4) scale(.62)"><g class="f" style="animation-delay:670ms"><use href="#a"/></g></g>
+<g transform="translate(366.5 235.4) scale(.62)"><g class="f" style="animation-delay:760ms"><use href="#a"/></g></g>
+<g transform="translate(393 235.4) scale(.62)"><g class="f" style="animation-delay:850ms"><use href="#a"/></g></g>
+<g transform="translate(419.5 235.4) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#a"/></g></g>
+<g transform="translate(446 235.4) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#a"/></g></g>
+<g transform="translate(472.5 235.4) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#a"/></g></g>
+<g transform="translate(499 235.4) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#a"/></g></g>
+<g transform="translate(525.5 235.4) scale(.62)"><g class="f" style="animation-delay:1300ms"><use href="#a"/></g></g>
+<g transform="translate(552 235.4) scale(.62)"><g class="f" style="animation-delay:1390ms"><use href="#a"/></g></g>
+<g transform="translate(578.5 235.4) scale(.62)"><g class="f" style="animation-delay:1480ms"><use href="#a"/></g></g>
+<g transform="translate(340 265.2) scale(.62)"><g class="f" style="animation-delay:760ms"><use href="#a"/></g></g>
+<g transform="translate(366.5 265.2) scale(.62)"><g class="f" style="animation-delay:850ms"><use href="#a"/></g></g>
+<g transform="translate(393 265.2) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#a"/></g></g>
+<g transform="translate(419.5 265.2) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#a"/></g></g>
+<g transform="translate(446 265.2) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#a"/></g></g>
+<g transform="translate(472.5 265.2) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#a"/></g></g>
+<g transform="translate(499 265.2) scale(.62)"><g class="f" style="animation-delay:1300ms"><use href="#a"/></g></g>
+<g transform="translate(525.5 265.2) scale(.62)"><g class="f" style="animation-delay:1390ms"><use href="#a"/></g></g>
+<g transform="translate(552 265.2) scale(.62)"><g class="f" style="animation-delay:1480ms"><use href="#a"/></g></g>
+<g transform="translate(578.5 265.2) scale(.62)"><g class="f" style="animation-delay:1570ms"><use href="#a"/></g></g>
+<g transform="translate(340 295.0) scale(.62)"><g class="f" style="animation-delay:850ms"><use href="#a"/></g></g>
+<g transform="translate(366.5 295.0) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#a"/></g></g>
+<g transform="translate(393 295.0) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#a"/></g></g>
+<g transform="translate(419.5 295.0) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#a"/></g></g>
+<g transform="translate(446 295.0) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#a"/></g></g>
+<g transform="translate(472.5 295.0) scale(.62)"><g class="f" style="animation-delay:1300ms"><use href="#a"/></g></g>
+<g transform="translate(499 295.0) scale(.62)"><g class="f" style="animation-delay:1390ms"><use href="#a"/></g></g>
+<g transform="translate(525.5 295.0) scale(.62)"><g class="f" style="animation-delay:1480ms"><use href="#a"/></g></g>
+<g transform="translate(552 295.0) scale(.62)"><g class="f" style="animation-delay:1570ms"><use href="#a"/></g></g>
+<g transform="translate(578.5 295.0) scale(.62)"><g class="f" style="animation-delay:1660ms"><use href="#a"/></g></g>
+<g transform="translate(340 324.8) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#a"/></g></g>
+<g transform="translate(366.5 324.8) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#a"/></g></g>
+<g transform="translate(393 324.8) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#a"/></g></g>
+<g transform="translate(419.5 324.8) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#a"/></g></g>
+<g transform="translate(446 324.8) scale(.62)"><g class="f" style="animation-delay:1300ms"><use href="#a"/></g></g>
+<g transform="translate(472.5 324.8) scale(.62)"><g class="f" style="animation-delay:1390ms"><use href="#a"/></g></g>
+<g transform="translate(499 324.8) scale(.62)"><g class="f" style="animation-delay:1480ms"><use href="#a"/></g></g>
+<g transform="translate(525.5 324.8) scale(.62)"><g class="f" style="animation-delay:1570ms"><use href="#a"/></g></g>
+<g transform="translate(552 324.8) scale(.62)"><g class="f" style="animation-delay:1660ms"><use href="#a"/></g></g>
+<g transform="translate(578.5 324.8) scale(.62)"><g class="f" style="animation-delay:1750ms"><use href="#a"/></g></g>
+<g transform="translate(340 354.6) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#a"/></g></g>
+<g transform="translate(366.5 354.6) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#a"/></g></g>
+<g transform="translate(393 354.6) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#a"/></g></g>
+<g transform="translate(419.5 354.6) scale(.62)"><g class="f" style="animation-delay:1300ms"><use href="#a"/></g></g>
+<g transform="translate(446 354.6) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(472.5 354.6) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(499 354.6) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(525.5 354.6) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(552 354.6) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(578.5 354.6) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(340 384.4) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(366.5 384.4) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(393 384.4) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(419.5 384.4) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(446 384.4) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(472.5 384.4) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(499 384.4) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(525.5 384.4) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(552 384.4) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(578.5 384.4) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(340 414.2) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(366.5 414.2) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(393 414.2) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(419.5 414.2) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(446 414.2) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(472.5 414.2) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(499 414.2) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(525.5 414.2) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(552 414.2) scale(.62)"><use href="#ao"/></g>
+<g transform="translate(578.5 414.2) scale(.62)"><use href="#ao"/></g>
+<rect x="654" y="122" width="578" height="340" rx="18" fill="#34d399" fill-opacity=".07" stroke="#34d399" stroke-opacity=".45" stroke-width="2"/>
+<text x="680" y="292" font-size="118" font-weight="700" fill="#34d399" letter-spacing="-4" filter="url(#b)" opacity=".5">61%</text>
+<text x="680" y="292" font-size="118" font-weight="700" fill="#34d399" letter-spacing="-4">61%</text>
+<g font-size="25" fill="#fff"><text x="684" y="344">of files say</text><text x="684" y="382" font-weight="700">“always” or “must”</text></g>
+<g transform="translate(946 146.0) scale(.62)"><g class="f" style="animation-delay:400ms"><use href="#m"/></g></g>
+<g transform="translate(972.5 146.0) scale(.62)"><g class="f" style="animation-delay:490ms"><use href="#m"/></g></g>
+<g transform="translate(999 146.0) scale(.62)"><g class="f" style="animation-delay:580ms"><use href="#m"/></g></g>
+<g transform="translate(1025.5 146.0) scale(.62)"><g class="f" style="animation-delay:670ms"><use href="#m"/></g></g>
+<g transform="translate(1052 146.0) scale(.62)"><g class="f" style="animation-delay:760ms"><use href="#m"/></g></g>
+<g transform="translate(1078.5 146.0) scale(.62)"><g class="f" style="animation-delay:850ms"><use href="#m"/></g></g>
+<g transform="translate(1105 146.0) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#m"/></g></g>
+<g transform="translate(1131.5 146.0) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#m"/></g></g>
+<g transform="translate(1158 146.0) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#m"/></g></g>
+<g transform="translate(1184.5 146.0) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#m"/></g></g>
+<g transform="translate(946 175.8) scale(.62)"><g class="f" style="animation-delay:490ms"><use href="#m"/></g></g>
+<g transform="translate(972.5 175.8) scale(.62)"><g class="f" style="animation-delay:580ms"><use href="#m"/></g></g>
+<g transform="translate(999 175.8) scale(.62)"><g class="f" style="animation-delay:670ms"><use href="#m"/></g></g>
+<g transform="translate(1025.5 175.8) scale(.62)"><g class="f" style="animation-delay:760ms"><use href="#m"/></g></g>
+<g transform="translate(1052 175.8) scale(.62)"><g class="f" style="animation-delay:850ms"><use href="#m"/></g></g>
+<g transform="translate(1078.5 175.8) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#m"/></g></g>
+<g transform="translate(1105 175.8) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#m"/></g></g>
+<g transform="translate(1131.5 175.8) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#m"/></g></g>
+<g transform="translate(1158 175.8) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#m"/></g></g>
+<g transform="translate(1184.5 175.8) scale(.62)"><g class="f" style="animation-delay:1300ms"><use href="#m"/></g></g>
+<g transform="translate(946 205.6) scale(.62)"><g class="f" style="animation-delay:580ms"><use href="#m"/></g></g>
+<g transform="translate(972.5 205.6) scale(.62)"><g class="f" style="animation-delay:670ms"><use href="#m"/></g></g>
+<g transform="translate(999 205.6) scale(.62)"><g class="f" style="animation-delay:760ms"><use href="#m"/></g></g>
+<g transform="translate(1025.5 205.6) scale(.62)"><g class="f" style="animation-delay:850ms"><use href="#m"/></g></g>
+<g transform="translate(1052 205.6) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#m"/></g></g>
+<g transform="translate(1078.5 205.6) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#m"/></g></g>
+<g transform="translate(1105 205.6) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#m"/></g></g>
+<g transform="translate(1131.5 205.6) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#m"/></g></g>
+<g transform="translate(1158 205.6) scale(.62)"><g class="f" style="animation-delay:1300ms"><use href="#m"/></g></g>
+<g transform="translate(1184.5 205.6) scale(.62)"><g class="f" style="animation-delay:1390ms"><use href="#m"/></g></g>
+<g transform="translate(946 235.4) scale(.62)"><g class="f" style="animation-delay:670ms"><use href="#m"/></g></g>
+<g transform="translate(972.5 235.4) scale(.62)"><g class="f" style="animation-delay:760ms"><use href="#m"/></g></g>
+<g transform="translate(999 235.4) scale(.62)"><g class="f" style="animation-delay:850ms"><use href="#m"/></g></g>
+<g transform="translate(1025.5 235.4) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#m"/></g></g>
+<g transform="translate(1052 235.4) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#m"/></g></g>
+<g transform="translate(1078.5 235.4) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#m"/></g></g>
+<g transform="translate(1105 235.4) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#m"/></g></g>
+<g transform="translate(1131.5 235.4) scale(.62)"><g class="f" style="animation-delay:1300ms"><use href="#m"/></g></g>
+<g transform="translate(1158 235.4) scale(.62)"><g class="f" style="animation-delay:1390ms"><use href="#m"/></g></g>
+<g transform="translate(1184.5 235.4) scale(.62)"><g class="f" style="animation-delay:1480ms"><use href="#m"/></g></g>
+<g transform="translate(946 265.2) scale(.62)"><g class="f" style="animation-delay:760ms"><use href="#m"/></g></g>
+<g transform="translate(972.5 265.2) scale(.62)"><g class="f" style="animation-delay:850ms"><use href="#m"/></g></g>
+<g transform="translate(999 265.2) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#m"/></g></g>
+<g transform="translate(1025.5 265.2) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#m"/></g></g>
+<g transform="translate(1052 265.2) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#m"/></g></g>
+<g transform="translate(1078.5 265.2) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#m"/></g></g>
+<g transform="translate(1105 265.2) scale(.62)"><g class="f" style="animation-delay:1300ms"><use href="#m"/></g></g>
+<g transform="translate(1131.5 265.2) scale(.62)"><g class="f" style="animation-delay:1390ms"><use href="#m"/></g></g>
+<g transform="translate(1158 265.2) scale(.62)"><g class="f" style="animation-delay:1480ms"><use href="#m"/></g></g>
+<g transform="translate(1184.5 265.2) scale(.62)"><g class="f" style="animation-delay:1570ms"><use href="#m"/></g></g>
+<g transform="translate(946 295.0) scale(.62)"><g class="f" style="animation-delay:850ms"><use href="#m"/></g></g>
+<g transform="translate(972.5 295.0) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#m"/></g></g>
+<g transform="translate(999 295.0) scale(.62)"><g class="f" style="animation-delay:1030ms"><use href="#m"/></g></g>
+<g transform="translate(1025.5 295.0) scale(.62)"><g class="f" style="animation-delay:1120ms"><use href="#m"/></g></g>
+<g transform="translate(1052 295.0) scale(.62)"><g class="f" style="animation-delay:1210ms"><use href="#m"/></g></g>
+<g transform="translate(1078.5 295.0) scale(.62)"><g class="f" style="animation-delay:1300ms"><use href="#m"/></g></g>
+<g transform="translate(1105 295.0) scale(.62)"><g class="f" style="animation-delay:1390ms"><use href="#m"/></g></g>
+<g transform="translate(1131.5 295.0) scale(.62)"><g class="f" style="animation-delay:1480ms"><use href="#m"/></g></g>
+<g transform="translate(1158 295.0) scale(.62)"><g class="f" style="animation-delay:1570ms"><use href="#m"/></g></g>
+<g transform="translate(1184.5 295.0) scale(.62)"><g class="f" style="animation-delay:1660ms"><use href="#m"/></g></g>
+<g transform="translate(946 324.8) scale(.62)"><g class="f" style="animation-delay:940ms"><use href="#m"/></g></g>
+<g transform="translate(972.5 324.8) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(999 324.8) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1025.5 324.8) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1052 324.8) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1078.5 324.8) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1105 324.8) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1131.5 324.8) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1158 324.8) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1184.5 324.8) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(946 354.6) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(972.5 354.6) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(999 354.6) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1025.5 354.6) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1052 354.6) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1078.5 354.6) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1105 354.6) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1131.5 354.6) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1158 354.6) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1184.5 354.6) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(946 384.4) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(972.5 384.4) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(999 384.4) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1025.5 384.4) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1052 384.4) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1078.5 384.4) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1105 384.4) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1131.5 384.4) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1158 384.4) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1184.5 384.4) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(946 414.2) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(972.5 414.2) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(999 414.2) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1025.5 414.2) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1052 414.2) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1078.5 414.2) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1105 414.2) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1131.5 414.2) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1158 414.2) scale(.62)"><use href="#mo"/></g>
+<g transform="translate(1184.5 414.2) scale(.62)"><use href="#mo"/></g>
+<text x="50" y="507" font-size="26" fill="#a7f3d0">1,126 CLAUDE.md and AGENTS.md files from public GitHub repos</text></svg>

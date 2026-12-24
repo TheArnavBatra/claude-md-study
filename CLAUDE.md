@@ -1,7 +1,7 @@
 # CLAUDE.md Corpus Study
 
 ## Project
-Empirical study of `CLAUDE.md` (and `AGENTS.md`) files scraped from public GitHub repos. Independent research project mentored by Prof. Kaiser Pister (UW–Madison) for an LOR. Aim: describe what developers put in these files, from a sample of about 1,000 public repos.
+Empirical study of `CLAUDE.md` (and `AGENTS.md`) files scraped from public GitHub repos. Independent research project mentored by Prof. Kaiser Pister (UW–Madison). Aim: describe what developers put in these files, from a sample of about 1,000 public repos.
 
 ## Research question
 What do developers actually put in `CLAUDE.md` files? Length, structure, sections, tools mentioned, code vs. prose, and how the files talk to the agent. Descriptive only: no causal claims.
